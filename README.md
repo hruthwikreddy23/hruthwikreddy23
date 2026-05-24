@@ -4,7 +4,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=hruthwikreddy23&label=Profile%20views&color=2563eb&style=flat" alt="profile views" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Full+Stack+Software+%2F+Data+Engineer;Building+scalable+web+platforms+%26+data+pipelines;AI-powered+systems+with+the+Claude+API;AWS+Certified+Solutions+Architect+%E2%80%93+Associate)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Full+Stack+Software+%2F+Data+Engineer;Building+scalable+web+platforms+%26+data+pipelines;AI-powered+systems+with+the+Claude+API;AWS+Certified+Solutions+Architect+%E2%80%93+Associate)](https://git.io/typing-svg)
 
 </div>
 
